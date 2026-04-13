@@ -1,0 +1,2 @@
+C:/Users/HP/OneDrive/Desktop/imss_pos/android/app/.cxx/Debug/3i565w4s/x86/CMakeFiles/edit_cache.dir
+C:/Users/HP/OneDrive/Desktop/imss_pos/android/app/.cxx/Debug/3i565w4s/x86/CMakeFiles/rebuild_cache.dir
